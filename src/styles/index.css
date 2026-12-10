@@ -11,8 +11,22 @@ body,
 }
 
 body {
-  font-family: 'Helvetica Neue', Helvetica, 'PingFang SC', 'Microsoft YaHei', Arial, sans-serif;
-  color: #303133;
-  background-color: #f5f7fa;
+  font-family: var(--hr-font-sans, 'HarmonyOS Sans SC', 'PingFang SC', 'Microsoft YaHei', sans-serif);
+  color: var(--hr-ink, #12261f);
+  background-color: var(--hr-bg, #f3f1ea);
   -webkit-font-smoothing: antialiased;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+button {
+  font-family: inherit;
+}
+
+img {
+  display: block;
+  max-width: 100%;
 }
